@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Aurora Beauty oferece cosméticos inteligentes, consultoria expert e experiências personalizadas para sua rotina de beleza." />
+  <title>Aurora Beauty | Cosméticos inteligentes e consultoria especializada</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Source+Sans+3:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#conteudo-principal">Ir para o conteúdo principal</a>
+
+  <header class="topbar" id="topo">
+    <div class="container nav-wrapper">
+      <a class="brand" href="#hero" aria-label="Aurora Beauty Início">
+        Aurora<span>Beauty</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-controls="menu-principal" aria-expanded="false">
+        <span class="sr-only">Abrir menu</span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+      <nav class="menu" id="menu-principal" aria-label="Principal">
+        <ul>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#produtos">Produtos</a></li>
+          <li><a href="#depoimentos">Depoimentos</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+        <button class="btn btn-small btn-outline" data-scroll-to="#consultoria">Agende uma consultoria</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo-principal">
+    <section id="hero" class="hero section">
+      <div class="container hero-grid" data-animate>
+        <div class="hero-content" data-animate>
+          <p class="eyebrow">COSMÉTICOS DE ALTO DESEMPENHO</p>
+          <h1>Beleza inteligente para quem exige resultados visíveis.</h1>
+          <p class="lead">Combinação de ciência, ingredientes premium e consultoria expert para entregar uma rotina completa e personalizada.</p>
+          <ul class="hero-benefits">
+            <li>Resultados clinicamente comprovados</li>
+            <li>Consultoras especialistas em skincare e haircare</li>
+            <li>Entrega express em todo o Brasil</li>
+          </ul>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#produtos">Explorar coleção</a>
+            <button class="btn btn-secondary" data-scroll-to="#consultoria">Agendar diagnóstico gratuito</button>
+          </div>
+          <div class="hero-stats" role="list">
+            <div class="stat" role="listitem">
+              <span class="stat-value">92%</span>
+              <span class="stat-label">clientes com pele mais radiante em 30 dias</span>
+            </div>
+            <div class="stat" role="listitem">
+              <span class="stat-value">35k</span>
+              <span class="stat-label">consultorias presenciais e digitais realizadas</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-media" data-animate>
+          <picture>
+            <source srcset="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=900&q=80" media="(min-width: 768px)">
+            <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=700&q=80" alt="Consultora de beleza apresentando produtos Aurora Beauty" loading="lazy" />
+          </picture>
+          <div class="floating-card" aria-hidden="true">
+            <strong>Clean Beauty</strong>
+            <span>Formulações veganas com ativos sustentáveis.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre" class="section about">
+      <div class="container section-header" data-animate>
+        <p class="eyebrow">Sobre nós</p>
+        <h2>Experiência boutique com tecnologia de ponta.</h2>
+        <p>Aurora Beauty nasceu da união entre farmacêuticos e especialistas em beleza determinados a oferecer protocolos completos, seguros e com performance real para cada tipo de pele e cabelo.</p>
+      </div>
+      <div class="container about-grid" data-animate>
+        <article class="about-card" data-animate>
+          <h3>Ativos biomiméticos</h3>
+          <p>Ingredientes que replicam mecanismos naturais para reequilibrar pele e fios sem agredir.</p>
+        </article>
+        <article class="about-card" data-animate>
+          <h3>Laboratório próprio</h3>
+          <p>Controle total da cadeia de produção com testes dermatológicos e cruelty free.</p>
+        </article>
+        <article class="about-card" data-animate>
+          <h3>Consultoria 360°</h3>
+          <p>Especialistas certificados acompanham o pós-compra para garantir adesão e evolução.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="servicos" class="section services">
+      <div class="container section-header" data-animate>
+        <p class="eyebrow">Nossos serviços</p>
+        <h2>Protocolos personalizados com assinatura premium.</h2>
+      </div>
+      <div class="container services-grid">
+        <article class="service-card" data-animate>
+          <span class="service-icon card-emoji" role="img" aria-label="Skin coaching">🧴</span>
+          <h3>Skin coaching</h3>
+          <p>Diagnóstico de pele com visão clínica, cronograma de ativos e acompanhamento por 60 dias.</p>
+          <a class="link" href="#consultoria">Quero saber mais</a>
+        </article>
+        <article class="service-card" data-animate>
+          <span class="service-icon card-emoji" role="img" aria-label="Day spa corporativo">💆‍♀️</span>
+          <h3>Day spa corporativo</h3>
+          <p>Experiências multisensoriais in company para equipes que valorizam bem-estar e performance.</p>
+          <a class="link" href="#contato">Agende para sua empresa</a>
+        </article>
+        <article class="service-card" data-animate>
+          <span class="service-icon card-emoji" role="img" aria-label="Design de marca">🎨</span>
+          <h3>Design de marca</h3>
+          <p>Curadoria de produtos para redes de varejo com posicionamento e storytelling exclusivos.</p>
+          <a class="link" href="#produtos">Ver portfólio</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="produtos" class="section products">
+      <div class="container section-header" data-animate>
+        <p class="eyebrow">Coleção destaque</p>
+        <h2>Produtos hero criados para transformar rotinas.</h2>
+      </div>
+      <div class="container products-grid">
+        <article class="product-card" data-animate>
+          <img class="produto-img" src="https://lumisskincare.com/wp-content/uploads/2024/09/Copper-Peptide-Serum-back.png" alt="Sérum facial Aurora Beauty Lumina" loading="lazy" width="480" height="320" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=600&q=80';" />
+          <div class="product-info">
+            <h3>Lumina Peptide Serum</h3>
+            <p>Peptídeos biomiméticos e vitamina C pura para uniformizar o tom e devolver firmeza.</p>
+            <span class="tag">Best seller</span>
+          </div>
+        </article>
+        <article class="product-card" data-animate>
+          <img class="produto-img" src="https://www.americanas.com.br/_next/image?url=https%3A%2F%2Famericanas.vtexassets.com%2Farquivos%2Fids%2F12457847%2F7491727282_1_xlarge.jpg%3Fv%3D638754300060800000&w=768&q=90" alt="Máscara capilar Aurora Beauty Hydra" loading="lazy" width="480" height="320" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=600&q=80';" />
+          <div class="product-info">
+            <h3>Hydra Repair Mask</h3>
+            <p>Reposição de lipídios com ceramidas vegetais e ácido hialurônico de múltiplos pesos.</p>
+            <span class="tag">Vegano</span>
+          </div>
+        </article>
+        <article class="product-card" data-animate>
+          <img class="produto-img" src="https://www.freshlycosmetics.com/2766/oleo-corporal-natural-glow-edition.jpg" alt="Óleo corporal Aurora Beauty Glow" loading="lazy" width="480" height="320" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=600&q=80';" />
+          <div class="product-info">
+            <h3>Glow Body Oil</h3>
+            <p>Névoa seca com fitoesteróis e mica refletiva para um glow sofisticado instantâneo.</p>
+            <span class="tag">Novo</span>
+          </div>
+        </article>
+        <article class="product-card" data-animate>
+          <img class="produto-img" src="https://www.presentdaygifts.ca/cdn/shop/products/PD2021-ClassicBox-DSC01603.jpg?v=1625857998" alt="Kit presente Aurora Beauty" loading="lazy" width="480" height="320" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=600&q=80';" />
+          <div class="product-info">
+            <h3>Signature Gift Box</h3>
+            <p>Combina produtos chave com ritual guiado exclusivo ideal para presentes corporativos.</p>
+            <span class="tag">Corporate</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="experiencias" class="section experience">
+      <div class="container experience-wrapper">
+        <div class="experience-content" data-animate>
+          <p class="eyebrow light">Experiências Aurora</p>
+          <h2>Sensações que envolvem, resultados que permanecem.</h2>
+          <p>Nossos espaços flagship unem tecnologia de diagnóstico, terapia olfativa e mixology cosmética para entregar resultados imediatos com toque artesanal.</p>
+          <ul>
+            <li>Cabines privativas com biofeedback e análise de microbioma</li>
+            <li>Blend bar para customizar boosters e fragrâncias funcionais</li>
+            <li>Protocolos sazonais assinados por dermatologistas parceiros</li>
+          </ul>
+          <button class="btn btn-light" data-scroll-to="#contato">Reservar visita</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="depoimentos" class="section testimonials">
+      <div class="container section-header" data-animate>
+        <p class="eyebrow">Vozes reais</p>
+        <h2>Quem vive Aurora Beauty recomenda.</h2>
+      </div>
+      <div class="container testimonials-shell">
+        <button class="slider-control prev" type="button" aria-label="Depoimento anterior">
+          <span aria-hidden="true">&lsaquo;</span>
+        </button>
+        <div class="testimonials-track" role="list">
+          <article class="testimonial-card">
+            <p class="quote">"Em três semanas minha pele respondeu como nenhum protocolo dermatológico antigo. O acompanhamento é impecável."</p>
+            <div class="profile">
+              <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=200&q=80" alt="Foto de cliente Isabella Costa" loading="lazy" />
+              <div>
+                <strong>Isabella Costa</strong>
+                <span>CMO, Tech Glow</span>
+              </div>
+            </div>
+          </article>
+          <article class="testimonial-card">
+            <p class="quote">"Oferecemos o day spa Aurora para o time e foi um divisor de águas para retenção e clima organizacional."</p>
+            <div class="profile">
+              <img src="https://images.unsplash.com/photo-1544723795-3fb6469f5b39?auto=format&fit=crop&w=200&q=80" alt="Foto de cliente Rafael Teixeira" loading="lazy" />
+              <div>
+                <strong>Rafael Teixeira</strong>
+                <span>Head de RH, Atelier Group</span>
+              </div>
+            </div>
+          </article>
+          <article class="testimonial-card">
+            <p class="quote">"Como influenciadora, preciso de marcas com propósito real. A curadoria e storytelling da Aurora encantam qualquer público."</p>
+            <div class="profile">
+              <img src="https://images.unsplash.com/photo-1758183583798-b7038bca9272?q=80&w=676&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Foto de cliente Marina Duarte" loading="lazy" />
+              <div>
+                <strong>Marina Duarte</strong>
+                <span>Content creator</span>
+              </div>
+            </div>
+          </article>
+        </div>
+        <button class="slider-control next" type="button" aria-label="Próximo depoimento">
+          <span aria-hidden="true">&rsaquo;</span>
+        </button>
+      </div>
+    </section>
+
+    <section id="consultoria" class="section consult">
+      <div class="container consult-grid" data-animate>
+        <div class="consult-content" data-animate>
+          <p class="eyebrow">Consultoria signature</p>
+          <h2>Diagnóstico completo com especialistas em até 48h.</h2>
+          <p>Conte com um beauty coach dedicado, análise laboratorial remota, rotina personalizada e acompanhamento quinzenal. Ideal para líderes, noivas e squads corporativos.</p>
+          <ul>
+            <li>Formulário digital com análise de estilo de vida</li>
+            <li>Box inicial com miniaturas e diário de uso</li>
+            <li>Revisões ao vivo e ajustes de ativos on demand</li>
+          </ul>
+        </div>
+        <form class="consult-form" data-animate aria-labelledby="consultoria-heading">
+          <h3 id="consultoria-heading">Quero começar minha consultoria</h3>
+          <label for="nome">Nome completo</label>
+          <input id="nome" name="nome" type="text" placeholder="Seu nome" required />
+          <label for="email">E-mail corporativo</label>
+          <input id="email" name="email" type="email" placeholder="nome@empresa.com" required />
+          <label for="objetivo">Objetivo principal</label>
+          <select id="objetivo" name="objetivo" required>
+            <option value="">Selecione</option>
+            <option value="rotina">Rotina facial personalizada</option>
+            <option value="capilar">Tratamento capilar intensivo</option>
+            <option value="corporativo">Programa corporativo</option>
+            <option value="presente">Experiência para presente</option>
+          </select>
+          <label for="mensagem">Conte-nos sobre você</label>
+          <textarea id="mensagem" name="mensagem" rows="4" placeholder="Compartilhe histórico, preferências e expectativas."></textarea>
+          <button class="btn btn-primary" type="submit">Receber proposta</button>
+          <p class="form-disclaimer">Garantimos resposta em até 48 horas úteis. Seus dados são tratados com confidencialidade.</p>
+        </form>
+      </div>
+    </section>
+
+    <section id="newsletter" class="section newsletter">
+      <div class="container newsletter-box" data-animate>
+        <div>
+          <p class="eyebrow light">Inside Aurora</p>
+          <h2>Conteúdo autoral e lançamentos em primeira mão.</h2>
+          <p>Inscreva-se para receber edições mensais com beauty intelligence, bastidores e convites exclusivos.</p>
+        </div>
+        <form class="newsletter-form" aria-label="Inscrição na newsletter">
+          <label class="sr-only" for="newsletter-email"></label>
+          <input id="newsletter-email" type="email" name="email" placeholder="Seu melhor e-mail" required />
+          <button class="btn btn-light" type="submit">Assinar agora</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="faq" class="section faq">
+      <div class="container section-header" data-animate>
+        <p class="eyebrow">Perguntas frequentes</p>
+        <h2>Transparência do laboratório à entrega.</h2>
+      </div>
+      <div class="container faq-grid" data-animate>
+        <details data-animate>
+          <summary>Os produtos são veganos e cruelty free?</summary>
+          <p>Sim, toda a linha Aurora Beauty é livre de testes em animais e utiliza ingredientes rastreados com selos internacionais de sustentabilidade.</p>
+        </details>
+        <details data-animate>
+          <summary>Posso combinar a consultoria com meu dermatologista?</summary>
+          <p>Claro. Nossos especialistas trabalham em conjunto com seu médico para potencializar resultados e otimizar prescrições.</p>
+        </details>
+        <details data-animate>
+          <summary>Entregam em todo o Brasil?</summary>
+          <p>Sim, contamos com centros de distribuição em São Paulo e Recife que garantem entrega express nas capitais.</p>
+        </details>
+        <details data-animate>
+          <summary>Como funciona o programa corporativo?</summary>
+          <p>Desenhamos experiências exclusivas para squads com foco em employer branding, benefícios e eventos de relacionamento.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contato" class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand brand-footer" href="#topo">Aurora<span>Beauty</span></a>
+        <p>Propósito, ciência e sensorialidade para elevar o cuidado pessoal a outro nível.</p>
+        <div class="footer-meta">
+          <span>Horário boutique: Seg a Sáb, 10h às 20h</span>
+          <span>Atendimento digital: 24/7 via concierge</span>
+        </div>
+      </div>
+      <div>
+        <h3>Contato</h3>
+        <ul class="footer-links">
+          <li><a href="tel:+551130000000">+55 11 3000-0000</a></li>
+          <li><a href="mailto:hello@aurorabeauty.com">hello@aurorabeauty.com</a></li>
+          <li><a href="https://maps.app.goo.gl/7Qw8Aq3BbA6" target="_blank" rel="noopener">Flagship Jardins, São Paulo</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Siga Aurora</h3>
+        <ul class="footer-social">
+          <li><a href="https://www.instagram.com" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://www.youtube.com" target="_blank" rel="noopener">YouTube</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Documentos</h3>
+        <ul class="footer-links">
+          <li><a href="#">Política de privacidade</a></li>
+          <li><a href="#">Código de ética</a></li>
+          <li><a href="#">Manual de imprensa</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2025 Aurora Beauty. Todos os direitos reservados.</span>
+      <button class="btn btn-small btn-outline back-to-top" data-scroll-to="#topo">Voltar ao topo</button>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
